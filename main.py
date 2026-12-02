@@ -1,5 +1,5 @@
 print('hello')
-VERSION="2.0"
+VERSION="2.1"
 
 
 print(2+2)
